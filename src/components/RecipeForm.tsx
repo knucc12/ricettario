@@ -81,6 +81,7 @@ const RecipeForm = ({ defaultValues, onSubmit }: RecipeFormProps) => {
 
     return (
         <form onSubmit={addRecipe} className="flex flex-col gap-4">
+            <p className="font-bold text-orange-400">Titolo</p>
             <input
                 className="bg-white border border-orange-200 rounded-xl w-full py-3 px-4 outline-none focus:ring-2 focus:ring-orange-400"
                 placeholder="Titolo"
@@ -93,6 +94,7 @@ const RecipeForm = ({ defaultValues, onSubmit }: RecipeFormProps) => {
                 }}
             />
             {formState.errors.title.map((error, i) => <p key={i} className="text-red-600 text-xs">{error}</p>)}
+            <p className="font-bold text-orange-400">Minuti</p>
             <input
                 className="bg-white border border-orange-200 rounded-xl w-full py-3 px-4 outline-none focus:ring-2 focus:ring-orange-400"
                 placeholder="Minuti"
@@ -106,6 +108,7 @@ const RecipeForm = ({ defaultValues, onSubmit }: RecipeFormProps) => {
                 }}
             />
             {formState.errors.minutes.map((error, i) => <p key={i} className="text-red-600 text-xs">{error}</p>)}
+            <p className="font-bold text-orange-400">Persone</p>
             <input
                 className="bg-white border border-orange-200 rounded-xl w-full py-3 px-4 outline-none focus:ring-2 focus:ring-orange-400"
                 placeholder="Persone"
@@ -119,6 +122,7 @@ const RecipeForm = ({ defaultValues, onSubmit }: RecipeFormProps) => {
                 }}
             />
             {formState.errors.servings.map((error, i) => <p key={i} className="text-red-600 text-xs">{error}</p>)}
+            <p className="font-bold text-orange-400">Difficoltà</p>
             <select
                 className="bg-white border border-orange-200 rounded-xl w-full py-3 px-4 outline-none focus:ring-2 focus:ring-orange-400"
                 value={formState.values.difficulty}
@@ -133,6 +137,7 @@ const RecipeForm = ({ defaultValues, onSubmit }: RecipeFormProps) => {
                 <option value="media">media</option>
                 <option value="difficile">difficile</option>
             </select>
+            <p className="font-bold text-orange-400">Categoria</p>
             <select
                 className="bg-white border border-orange-200 rounded-xl w-full py-3 px-4 outline-none focus:ring-2 focus:ring-orange-400"
                 value={formState.values.categoryId}
